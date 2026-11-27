@@ -1,6 +1,10 @@
 # newsimg26 — Sum up 26 November 2026's world news in one image
 
-Entry for the make.fun bounty `news-image-20261126` ($100; 1st $20,
+[![make.fun · news-image-20261126](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![rank](https://make.fun/badge/news-image-20261126/PakBOSS-007/newsimg26/rank.svg)](https://make.fun/bounty/news-image-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![reward](https://make.fun/badge/news-image-20261126/PakBOSS-007/newsimg26/reward.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+
+Entry for the [make.fun](https://make.fun/bounty/news-image-20261126) bounty `news-image-20261126` ($100; 1st $20,
 2nd $12, 3rd $6, 4th–10th $2, 11th–50th $1.20). The program writes
 one image, `entry.png`, that sums up Thursday 26 November 2026 in
 36 stories. An AI judge (z-ai/glm-5.3-flash) compares the images
@@ -100,3 +104,5 @@ cmp out/entry.png entry.png     # must match
 ## License
 
 MIT — see `LICENSE`.
+
+Referral code: yacq0m6m
